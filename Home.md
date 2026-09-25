@@ -6,7 +6,7 @@ This section will break down the usage of the program, feature by feature.
 Essentially, it is yet another frontend for YT-DLP written in C# WinForms.
 
 # Why Another YT-DLP Frontend?
-I made this specifically for the Vinesauce editing team to simplify the process of setting up and troubleshooting YT-DLP.  
+I made this primarily for the Vinesauce editing team to simplify the process of setting up and troubleshooting YT-DLP.  
 Since many team members have varying experience with YT-DLP, or may need specific ease-of-use features, this helps accommodate our specific needs.
 
 # What special features does this have?
