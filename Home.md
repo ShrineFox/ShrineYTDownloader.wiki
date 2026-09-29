@@ -1,8 +1,8 @@
-Welcome to the YTVideoListUpdater wiki!  
+Welcome to the ShrineYTDownloader wiki!  
 This section will break down the usage of the program, feature by feature.
 
-# What is YTVideoListUpdater?
-**YouTube Video List Updater** is a multipurpose tool for downloading videos from YouTube.  
+# What is ShrineYTDownloader?
+**Shrine YouTube Downloader** is a multipurpose tool for downloading videos from YouTube.  
 Essentially, it is yet another frontend for YT-DLP written in C# WinForms.
 
 # Why Another YT-DLP Frontend?
