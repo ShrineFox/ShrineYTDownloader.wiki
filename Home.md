@@ -1,5 +1,7 @@
 Welcome to the ShrineYTDownloader wiki!  
-This section will break down the usage of the program, feature by feature.
+This section will break down the usage of the program, feature by feature.  
+  
+![](https://i.imgur.com/kr75nFD.png)  
 
 # What is ShrineYTDownloader?
 **Shrine YouTube Downloader** is a multipurpose tool for downloading videos from YouTube.  
